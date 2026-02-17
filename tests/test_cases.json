@@ -1,0 +1,98 @@
+{
+  "school_problems": [
+    {
+      "id": 1,
+      "problem": "What is 12 × 8?",
+      "expected_answer": "96",
+      "category": "multiplication"
+    },
+    {
+      "id": 2,
+      "problem": "If I have 5 apples and buy 3 more, how many apples do I have in total?",
+      "expected_answer": "8",
+      "category": "addition"
+    },
+    {
+      "id": 3,
+      "problem": "What is the area of a rectangle with length 6 meters and width 4 meters?",
+      "expected_answer": "24",
+      "category": "geometry"
+    },
+    {
+      "id": 4,
+      "problem": "What is 48 divided by 6?",
+      "expected_answer": "8",
+      "category": "division"
+    },
+    {
+      "id": 5,
+      "problem": "If a pizza is cut into 8 equal slices and you eat 3 slices, what fraction of the pizza did you eat?",
+      "expected_answer": "3/8",
+      "category": "fractions"
+    }
+  ],
+  "college_problems": [
+    {
+      "id": 1,
+      "problem": "Find the derivative of f(x) = 3x² + 5x",
+      "expected_answer": "6x + 5",
+      "category": "calculus"
+    },
+    {
+      "id": 2,
+      "problem": "Solve the equation 2x + 5 = 13",
+      "expected_answer": "x = 4",
+      "category": "algebra"
+    },
+    {
+      "id": 3,
+      "problem": "Calculate sin(π/4)",
+      "expected_answer": "√2/2 or 0.707",
+      "category": "trigonometry"
+    },
+    {
+      "id": 4,
+      "problem": "Find the integral of ∫(2x + 3)dx",
+      "expected_answer": "x² + 3x + C",
+      "category": "calculus"
+    },
+    {
+      "id": 5,
+      "problem": "Solve the quadratic equation x² - 5x + 6 = 0",
+      "expected_answer": "x = 2 or x = 3",
+      "category": "algebra"
+    }
+  ],
+  "university_problems": [
+    {
+      "id": 1,
+      "problem": "Solve the differential equation dy/dx + y = e^x",
+      "expected_answer": "y = (1/2)e^x + Ce^(-x)",
+      "category": "differential_equations"
+    },
+    {
+      "id": 2,
+      "problem": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "expected_answer": "λ = 3, λ = 1",
+      "category": "linear_algebra"
+    },
+    {
+      "id": 3,
+      "problem": "Prove that the sum of angles in a triangle equals 180 degrees using Euclidean geometry",
+      "expected_answer": "Proof using parallel lines and alternate angles",
+      "category": "geometry_proof"
+    },
+    {
+      "id": 4,
+      "problem": "Compute the Laplace transform of f(t) = e^(2t)",
+      "expected_answer": "F(s) = 1/(s-2) for s > 2",
+      "category": "transforms"
+    },
+    {
+      "id": 5,
+      "problem": "Show that (R, +) is an abelian group",
+      "expected_answer": "Proof showing closure, associativity, identity, inverse, commutativity",
+      "category": "abstract_algebra"
+    }
+  ]
+}
